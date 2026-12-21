@@ -4,30 +4,21 @@
   <object>
     <Category>houseSale</Category>
     <ExternalId>kps-8093911209</ExternalId>
-    <Description>Продается шикарный кирпичный дом 170м2 с выровненным и облагороженным участком с видом на пруд.
-В доме 3 комнаты, одна из них мастер-спальня с санузлом и гардеробной (дверь из мастер-спальни теплый алюминий), и просторная кухня - гостиная с выходом на веранду 30 м2 ( теплый алюминий).
-Вокруг всего дома отмостка и сформирована ливневка, высажены деревья, кусты, цветы . Забор с освещением напечатан на 3-д принтере ( единственный в Твери), два парковочных места.
-В дом заведена вода, газ, электричество , станция био очистки . Система ливневой канализации участка выведена в центральную уличную сеть.
-Фундамент - 2 ряда фундаментных блоков толщиной 500 мм. Верхний и нижний армирующий пояс высотой 250 мм.
-Крыша - вальмовая скатная.
-Стены - газоблок 400 мм, Ceresit - штукатурка
-Окна - КВЕ двухкамерный, ламинация графит.
-Теплые полы по всему дому на сшитом полиэтилене, входная дверь с терморазрывом Thermo premium, чердачное пространство
-Внутренняя отделка - white box, штукатурка Rotband.
-Электроооборудование - Schneider Electric и Legrand
-Отопление и электронагрев выполнены по проекту фирмы Теплов, оборудование - Buderus, Stout, Bosch. Теплый пол.
-По Вашему запросу мы можем Вам построить баню, организовать зону барбекю, ремонт.
-В поселке своя управляющая компания, магазин, детская, спортивная площадка, пруд с рыбой( форель, осетр, белый Амур)
-Расстояние до Твери - 10 км.
-Автомагистраль - съезд с М11(платка)
-В течение двух лет будет построена высокоскоростная магистраль протяженностью 4,6 км (Автодорога академика Туполева), это делает локацию привлекательной, так как не будет пробок , и время в пути до дома максимально сократится.
-ЗАГОРОДНЫЙ КОМПЛЕКС ENCORE RESORT
-строится в 7 минутах от поселка! Это повышает инвестиционную привлекательность домов и стоимости земельных участков.
-Продажа от застройщика по договору подряда, вся сумма в договоре, полное юридическое сопровождение . Все формы оплаты : наличные, рассрочка, ипотека, трейд-Ин.</Description>
+    <Description>Продаётся одноэтажный дом площадью 170 м² на выровненном и благоустроенном участке 10 соток с видом на пруд в КП «Счастье».
+Специальная цена действует до 31 декабря.
+В доме три комнаты. В мастер-спальне есть небольшая гардеробная и собственный санузел. Из просторной кухни-гостиной есть выход на веранду площадью 24 м². Веранда входит в общую площадь дома. Дверь из мастер-спальни и конструкция веранды выполнены из тёплого алюминия.
+Вокруг дома сделана отмостка, ливневая канализация выведена в уличную сеть. На участке высажены деревья, кустарники и цветы. Есть забор с подсветкой, напечатанный на 3D-принтере, и два парковочных места.
+В дом заведены вода, газ и электричество. Установлена станция биологической очистки. Водяные тёплые полы из сшитого полиэтилена смонтированы по всему дому.
+Фундамент выполнен из двух рядов блоков толщиной 500 мм с верхним и нижним армирующими поясами по 250 мм. Несущие стены выполнены из газобетонных блоков. Крыша вальмовая, фасад оштукатурен материалами Ceresit. Установлены окна КВЕ с двухкамерными стеклопакетами и ламинацией в цвете графит, а также входная дверь с терморазрывом Thermo Premium.
+Предчистовая отделка White Box, штукатурка Rotband. Электрооборудование Schneider Electric и Legrand. Отопление и водонагрев выполнены по проекту фирмы «Теплов». Установлено оборудование Buderus, Stout и Bosch.
+По запросу можно заказать ремонт, строительство бани и обустройство зоны барбекю.
+В посёлке есть управляющая компания, магазин, детская и спортивная площадки, пруд с форелью, осетром и белым амуром.
+До Твери 10 км, есть съезд с платной трассы М11. В районе посёлка запланировано строительство скоростной дороги протяжённостью 4,6 км. В семи минутах от посёлка строится загородный комплекс Encore Resort.
+Продажа от застройщика по договору подряда. В договоре указывается полная сумма. Предусмотрено юридическое сопровождение. Возможны оплата наличными, рассрочка, ипотека и трейд-ин.</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
     <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
+      <Lat>56.817820</Lat>
+      <Lng>36.170254</Lng>
     </Coordinates>
     <Phones>
       <PhoneSchema>
@@ -45,147 +36,115 @@
     <RepairType>no</RepairType>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/01.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-d8c6df47d9e11d70.jpg</FullUrl>
         <IsDefault>true</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/02.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-0d4b98c343af5e5d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/03.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-a74daf69077003bf.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/04.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-26dd345e50c21c85.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/05.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-2d1198bbbd71892f.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/06.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-e12e87e96889f027.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/07.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-db3a6396ccc47ac6.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/08.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-0c5dab675f890d28.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/09.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-6dc1e6a6527ae760.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/10.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-b25dc5d11a06a818.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/11.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-379283a417b8abe1.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/12.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-02cbd8904a5f8baf.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/13.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-04575ac045fe95dd.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/14.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-2f285b39a58327fd.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/15.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-9a20cd117739f98d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/16.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-181b73b8620cd27a.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/17.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-d6801bf532752981.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/18.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-44cb82022bdb6044.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/19.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-3187ee478f2cd6f8.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/20.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-0852001d6c6c8d43.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/21.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-be0c2358ec30d310.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/22.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-ca0b6563d1643f65.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/23.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-c287440e3b06a73c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/24.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-6a7faba11560c304.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/25.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-344d10eecb1a1be4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/26.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-a96a05ba4af10325.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/27.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/client-35c53218241e445d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/28.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/29.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/30.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/31.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/32.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/33.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/34.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/35.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/36.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8093911209/general-0440472b636260cc.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
     </Photos>
@@ -211,12 +170,13 @@
     </Water>
     <House>
       <MaterialTypes>
-        <MaterialType>brick</MaterialType>
+        <MaterialType>aerocreteBlock</MaterialType>
       </MaterialTypes>
+      <HasTerrace>true</HasTerrace>
       <Condition>interiorDecorationRequired</Condition>
     </House>
     <BargainTerms>
-      <Price>17000000</Price>
+      <Price>13999999</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -224,23 +184,17 @@
   <object>
     <Category>houseSale</Category>
     <ExternalId>kps-8094003452</ExternalId>
-    <Description>Продается дом 100 м2 с участком ИЖС 13 соток!
-3 комнаты с ремонтом (одна из них с гардеробной)
-Кухня - гостиная
-Можно пристроить террасу 25 м2 при желании
-Строительство и продажа от юридического лица, подходит под все ипотечные программы.
-Дом находится в закрытом живописном коттеджном посёлке "Счастье"
-В стоимость дома входит подключение газа, электричества, установка септика и колодца! Ремонт! Дом «под ключ».
-Инфраструктура поселка: расстояние от г. Тверь 10 км, расстояние от будущей развязки М11 2 км, расстояние от остановки общественного транспорта 1 км, расстояние до р. Орша 700 м, лес по границе участков.
-В течение двух лет будет построена высокоскоростная магистраль протяженностью 4,6 км (Автодорога академика Туполева), это делает локацию привлекательной, так как не будет пробок, и время в пути до дома максимально сократится.
-ЗАГОРОДНЫЙ КОМПЛЕКС ENCORE RESORT
-строится в 7 минутах от поселка! Это повышает инвестиционную привлекательность домов и стоимость земельных участков.
-В поселке ведется строительство СПА-центра (сауна, спортзал, йога-центр), в ближайший год появится магазин и детские площадки, территория поселка закрывается по мере строительства!
-Возможны все формы приобретения: наличные, ипотека, рассрочка, трейд-ин!</Description>
+    <Description>Продаётся дом площадью 106,5 м² на участке ИЖС 13 соток в закрытом коттеджном посёлке «Счастье».
+Специальная цена действует до 31 декабря.
+В доме три спальни и кухня-гостиная. При желании можно пристроить террасу площадью 25 м².
+Дом продаётся с предчистовой отделкой White Box. В стоимость входят подключение газа и электричества, обустройство скважины и установка станции биологической очистки.
+До Твери 10 км, до остановки общественного транспорта 1 км, до реки Орши 700 м. Лес начинается у границы посёлка. До будущей развязки М11 около 2 км. В районе посёлка запланировано строительство скоростной дороги протяжённостью 4,6 км.
+В семи минутах от посёлка строится загородный комплекс Encore Resort. В самом посёлке строят спа-центр с сауной, спортзалом и залом для йоги. Запланированы магазин и детские площадки.
+Строительством и продажей занимается юридическое лицо. Возможны ипотека, рассрочка, оплата наличными и трейд-ин.</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
     <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
+      <Lat>56.817820</Lat>
+      <Lng>36.170254</Lng>
     </Coordinates>
     <Phones>
       <PhoneSchema>
@@ -249,136 +203,140 @@
       </PhoneSchema>
     </Phones>
     <SettlementName>Счастье</SettlementName>
-    <TotalArea>100</TotalArea>
+    <TotalArea>106.5</TotalArea>
     <HasElectricity>true</HasElectricity>
     <HasWater>true</HasWater>
     <HasGas>true</HasGas>
     <HasDrainage>true</HasDrainage>
     <WcLocationType>indoors</WcLocationType>
-    <RepairType>cosmetic</RepairType>
+    <RepairType>no</RepairType>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/01-plan100.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-72e5c9c51bc300dd.jpg</FullUrl>
         <IsDefault>true</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/02.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-5eba8046539e2d1d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/03.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-209edcbf270833ed.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/04.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-11f988bdfd92e170.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/05.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-f3ce70be9fdaed9a.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/06.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-184c38911eff569c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/07.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-c00d88946c185b68.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/08.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-4e5e9efabce67444.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/09.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-7c6f81bc7054a099.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/10.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-1d6a71f32c09c556.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/11.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-5cc502dd6a9e6bf7.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/12.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-4cbfafa40222767e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/13.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-6218056f29f48ddb.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/14.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-d599917a878ee413.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/15.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-1ae33c1115c5cdc6.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/16.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-15bee7d344e4dad3.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/17.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-3c94c80f3124cee0.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/18.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-33160e7ec2e05a6c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/19.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-6b1fcb230ab5fba7.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/20.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-56d4e62089fa4413.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/21.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-5508bf1d46801a2c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/22.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-146bdc1c2bacca99.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/23.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-40de0e80d8624115.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/24.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-9d50ce0d28c6bee4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/25.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-7af520755ef5c161.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/26.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-82f9a93cad42f514.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/27.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-cc81f704a667a27c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/28.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-6a8a479bf6655fef.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/29.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-6ea6bc64c12e3225.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/30.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/client-022cf658814d0747.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/31.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/01-plan100.jpg</FullUrl>
+        <IsDefault>false</IsDefault>
+      </PhotoSchema>
+      <PhotoSchema>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094003452/general-0440472b636260cc.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
     </Photos>
@@ -400,16 +358,16 @@
       <Type>septicTank</Type>
     </Drainage>
     <Water>
-      <SuburbanWaterType>well</SuburbanWaterType>
+      <SuburbanWaterType>borehole</SuburbanWaterType>
     </Water>
     <House>
       <MaterialTypes>
         <MaterialType>solidWood</MaterialType>
       </MaterialTypes>
-      <Condition>ready</Condition>
+      <Condition>interiorDecorationRequired</Condition>
     </House>
     <BargainTerms>
-      <Price>9400000</Price>
+      <Price>6999999</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -417,24 +375,22 @@
   <object>
     <Category>houseSale</Category>
     <ExternalId>kps-8094038791</ExternalId>
-    <Description>Дом мечты ждет своих хозяев в поселке «Счастье»!
+    <Description>Продаётся дом площадью 140 м² в живописном посёлке.
+Специальная цена действует до 31 декабря.
 Представьте себе утро, когда вы просыпаетесь не от шума машин за окном, а от пения птиц и аромата свежесваренного кофе...
-Представили? А теперь представьте этот самый идеальный день в своем собственном доме площадью 140 квадратных метров с участком от 10 соток!
-Вот что вас ждет здесь:
-Закрытый и уютный посёлок «Счастье», где каждый найдёт свое личное пространство;
-Возможность построить именно тот дом, о котором всегда мечтали (строительство ведётся юридическим лицом, так что никаких рисков);
-Удобная инфраструктура: всего 10 километров от города Твери, рядом остановка общественного транспорта и будущая развязка трассы М11;
-В течение двух лет будет построена высокоскоростная магистраль протяженностью 4,6 км (Автодорога академика Туполева), это делает локацию привлекательная, так как не будет пробок , и время в пути до дома максимально сократится.
-ЗАГОРОДНЫЙ КОМПЛЕКС ENCORE RESORT
-строится в 7 минутах от поселка! Это повышает инвестиционную привлекательность домов и стоимости земельных участков.
-Природа вокруг: река Орша всего в 700 метрах, лес совсем близко – идеальные условия для отдыха и прогулок на свежем воздухе;
-Для тех, кто любит комфорт и удобство: ремонт можно заказать по своему вкусу или сделать его самостоятельно.
-И самое приятное: ваш новый дом может стать реальностью благодаря возможности приобрести жилье через любую ипотеку!
-Не упустите шанс поселиться там, где ваша жизнь станет еще счастливее!</Description>
+Представили? А теперь представьте этот день в своём доме площадью 140 квадратных метров на участке 10 соток!
+«Счастье» — закрытый и уютный посёлок, где у каждого есть своё личное пространство.
+Строительство ведёт юридическое лицо.
+До Твери 10 км. Рядом остановка общественного транспорта и будущая развязка трассы М11.
+В районе посёлка запланировано строительство скоростной дороги протяжённостью 4,6 км.
+В семи минутах от посёлка строится загородный комплекс Encore Resort.
+Река Орша всего в 700 метрах. Совсем рядом лес и места для прогулок на свежем воздухе.
+Дом можно приобрести в ипотеку.
+Дом продаётся с предчистовой отделкой White Box. Ремонт возможен по согласованию с покупателем.</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
     <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
+      <Lat>56.817820</Lat>
+      <Lng>36.170254</Lng>
     </Coordinates>
     <Phones>
       <PhoneSchema>
@@ -452,139 +408,91 @@
     <RepairType>no</RepairType>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/01.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-0b63e4ad45d104f0.jpg</FullUrl>
         <IsDefault>true</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/02.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-ca28db1a1f1bdfc8.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/03.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-fbdfde0856ab0662.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/04.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-dc491cb525950348.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/05.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-69a3548410af0460.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/06.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-064d59a2a5f02f23.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/07.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-a8bec9a77880a39d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/08.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-e46aac99a32ea888.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/09.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-9450f0c6f8368cf7.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/10.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-17ed3ee497ec47fe.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/12.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-391b95c4b253e52f.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/13.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-b53754d8ff9b2300.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/14.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-ee703d53c31c836e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/15.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-59e16952e1a4132d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/16.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-eeb328e81ca173c2.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/17.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-a38756fdc1b603b8.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/18.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-b25c1a0c54d4103e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/19.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-b9964be1c770ef8e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/20.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-72f6ca282d525207.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/21.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/client-142057499ea7bbf4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/22.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/plan-787b1a771ee6d637.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/23.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/24.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/25.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/26.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/27.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/28.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/29.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/30.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/31.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/32.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/33.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/34.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/35.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094038791/general-0440472b636260cc.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
     </Photos>
@@ -616,7 +524,7 @@
       <Condition>interiorDecorationRequired</Condition>
     </House>
     <BargainTerms>
-      <Price>10500000</Price>
+      <Price>8999999</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -624,24 +532,21 @@
   <object>
     <Category>houseSale</Category>
     <ExternalId>kps-8094237015</ExternalId>
-    <Description>Дом мечты «Грей» из клееного бруса ждет своих хозяев в поселке «Счастье»!
+    <Description>Дом мечты «Грей» из клеёного бруса ждёт своих хозяев в посёлке «Счастье»!
 Представьте себе утро, когда вы просыпаетесь не от шума машин за окном, а от пения птиц и аромата свежесваренного кофе...
-Представили? А теперь представьте этот самый идеальный день в своем собственном доме площадью 120 квадратных метров с участком от 10 соток!
-Вот что вас ждет здесь:
-Закрытый и уютный посёлок «Счастье», где каждый найдет свое личное пространство;
-Возможность построить именно тот дом, о котором всегда мечтали (строительство ведётся юридическим лицом, так что никаких рисков);
-Удобная инфраструктура: всего 10 километров от города Твери, рядом остановка общественного транспорта и будущая развязка трассы М11;
-В течение двух лет будет построена высокоскоростная магистраль протяженностью 4,6 км (Автодорога академика Туполева), это делает локацию привлекательной, так как не будет пробок , и время в пути до дома максимально сократится.
-ЗАГОРОДНЫЙ КОМПЛЕКС ENCORE RESORT
-строится в 7 минутах от поселка! Это повышает инвестиционную привлекательность домов и стоимости земельных участков.
-Природа вокруг: река Орша всего в 700 метрах, лес совсем близко – идеальные условия для отдыха и прогулок на свежем воздухе;
-Для тех, кто любит комфорт и удобство: ремонт можно заказать по своему вкусу и добавить новые решения
-И самое приятное: ваш новый дом может стать реальностью благодаря возможности приобрести жилье через любую ипотеку!
-Не упустите шанс поселиться там, где ваша жизнь станет еще счастливее!</Description>
+Представили? А теперь представьте этот день в своём доме площадью 120 квадратных метров на участке 10 соток!
+«Счастье» — закрытый и уютный посёлок, где у каждого есть своё личное пространство.
+Строительство ведёт юридическое лицо.
+До Твери 10 км. Рядом остановка общественного транспорта и будущая развязка трассы М11.
+В районе посёлка запланировано строительство скоростной дороги протяжённостью 4,6 км.
+В семи минутах от посёлка строится загородный комплекс Encore Resort.
+Река Орша всего в 700 метрах. Совсем рядом лес и места для прогулок на свежем воздухе.
+Ремонт можно заказать по своему вкусу.
+Дом можно приобрести в ипотеку.</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
     <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
+      <Lat>56.817820</Lat>
+      <Lng>36.170254</Lng>
     </Coordinates>
     <Phones>
       <PhoneSchema>
@@ -659,39 +564,43 @@
     <RepairType>no</RepairType>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/01.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-fe2ed33d40a9a7dd.jpg</FullUrl>
         <IsDefault>true</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/02.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-3ed130bfbad14575.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/03.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-1b2d8d784b13d2b8.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/04.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-2232771ddb83d7d4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/05.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-10e185afacd52ec6.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/06.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-1476317cb53b2082.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/07.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-01f5ac4453ddfb00.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/08.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-6bac025929eca911.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/09.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/clean-e5911c600c3ae601.jpg</FullUrl>
+        <IsDefault>false</IsDefault>
+      </PhotoSchema>
+      <PhotoSchema>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094237015/general-0440472b636260cc.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
     </Photos>
@@ -730,28 +639,25 @@
   <object>
     <Category>houseSale</Category>
     <ExternalId>kps-8094358679</ExternalId>
-    <Description>Подходит под СЕМЕЙНУЮ ИПОТЕКУ!
-Дом 115 м² авторского дизайна без острых углов - сочетание комфорта, уникальности и красоты!
-Застройщик юр лицо, есть возможность приобретения под льготную семейную ипотеку от 5,7%. !!! Продажа идет по ДКП или по договору подряда, вся сумма в договоре, полное юридическое и ипотечное сопровождение. Возможны все формы оплаты: наличные, рассрочка, ипотека, рассмотрим Трейд-Ин!
-Срок постройки дома от 3х месяцев, есть возможность заказать отделку под ключ или дизайнерский ремонт!
-Характеристики и базовая комплектация дома:
-Фундамент: запас прочности троекратный! Нагрузка рассчитана 1000 кг на 1м2, основание – 2 ряда фундаментных блоков толщиной 500мм, глубина фундамента 1500 мм. Верхний и нижний армирующий пояс высотой 250 мм.
-Крыша: плоская пирог Технониколь!
-Стены: газоблок толщиной 300мм, утеплитель минеральная вата Технониколь толщиной 50 мм, штукатурка Ceresit мокрый фасад.
-Декор: рейки из дерева лиственницы (Иркутск), обработана маслами, радиусы дома и входная группа, в цвет окон.
-Внутренняя отделка идёт в подарок - White box, штукатурка Rotband.
-Электрооборудование: проект фирмы Электромаркет, оборудование Schneider Electric и Legrand. Отопление и водонагрев выполнены по проекту фирмы Теплов, оборудование Buderus, Bosch и Stout.
-Система теплый пол смонтирована по всей площади дома!
-Водоснабжение: колодец с системой очистки и насосной станцией!
-Канализация: септик станция полной очистки Эколайф!
-В коттеджном поселке будет своя управляющая компания, магазин, детская площадка, спортивная площадка, зона барбекю на острове, СПА центр, пруд с рыбой ( форель, осетр, белый амур)! Расстояние от города Тверь 10 км, расстояние от остановки общественного транспорта 1,5 км, доступность круглый год, съезд с М11 (платная магистраль)!
-В течение двух лет будет построена высокоскоростная магистраль протяженностью 4,6 км (Автодорога академика Туполева), это делает локацию привлекательной, так как не будет пробок , и время в пути до дома максимально сократится.
-ЗАГОРОДНЫЙ КОМПЛЕКС ENCORE RESORT
-строится в 7 минутах от поселка! Это повышает инвестиционную привлекательность домов и стоимости земельных участков.</Description>
+    <Description>Подходит под семейную ипотеку.
+Дом площадью 115 м² на участке 10 соток. Особенность проекта — скруглённые углы фасада и отделка рейками из лиственницы.
+Застройщик — юридическое лицо. Возможна покупка по программе семейной ипотеки от 5,7%. Продажа по договору купли-продажи или подряда с указанием полной суммы. Предусмотрено юридическое и ипотечное сопровождение. Возможны оплата наличными, рассрочка, ипотека и трейд-ин.
+Можно заказать отделку под ключ или дизайнерский ремонт.
+Фундамент рассчитан на нагрузку 1 000 кг на м². В основании два ряда блоков толщиной 500 мм. Глубина фундамента 1 500 мм, верхний и нижний армирующие пояса по 250 мм.
+Несущие стены выполнены из газобетонных блоков. Для плоской кровли использованы материалы Технониколь.
+Фасад утеплён минеральной ватой Технониколь толщиной 50 мм и оштукатурен материалами Ceresit.
+Рейки из иркутской лиственницы обработаны маслом. Входная группа и скруглённые участки фасада выполнены в цвет окон.
+Предчистовая отделка White Box со штукатуркой Rotband входит в стоимость.
+Электропроект выполнила фирма «Электромаркет». Установлено оборудование Schneider Electric и Legrand. Отопление и водонагрев выполнены по проекту фирмы Теплов, оборудование Buderus, Bosch и Stout.
+По всей площади дома смонтирован тёплый пол.
+Вода поступает из колодца. В доме предусмотрены система очистки воды и насосная станция.
+Канализация — станция полной очистки «Эколайф».
+До Твери 10 км, до остановки общественного транспорта 1,5 км. Круглогодичный подъезд, есть съезд с платной трассы М11. В посёлке предусмотрены управляющая компания, магазин, детская и спортивная площадки, зона барбекю на острове, спа-центр и пруд с рыбой.
+В районе посёлка запланировано строительство скоростной дороги протяжённостью 4,6 км. В семи минутах от посёлка строится загородный комплекс Encore Resort.</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
     <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
+      <Lat>56.817820</Lat>
+      <Lng>36.170254</Lng>
     </Coordinates>
     <Phones>
       <PhoneSchema>
@@ -769,151 +675,131 @@
     <RepairType>no</RepairType>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/01.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-25fdeb954e2a36f4.jpg</FullUrl>
         <IsDefault>true</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/02.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-33476ebd19c840b4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/03.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-1dbb5a8fd1d82c9b.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/04.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-83bd70c1950e8200.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/05.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-92c5a4c5c08b4670.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/06.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-25080c4bc60d2ef7.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/07.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-d67c1d1bc646442a.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/08.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-cac0dbef5b489f72.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/09.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-02b2dbeb61c86186.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/10.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-d918574f778eb34e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/11.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-4bb5ad8dd59ca524.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/12.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-51dd706d71dbab65.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/13.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-02d7820e9b9bda72.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/14.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-070406a402a99089.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/15.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-2e8175bad5c5a2d1.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/16.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-e71dc21f574ec226.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/17.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-50ee80568e06758d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/18.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-0e4e60a9d4e948b4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/19.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-8170cf7ec9f3f6d2.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/20.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-4df5d067a3d6c1ec.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/21.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-4637fd9f3e14eb07.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/22.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-c0bf47da06ad0d82.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/23.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-792e8c71747485b0.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/24.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-804fd5e961ff3c05.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/25.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-cf3743aac4155176.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/26.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-2c9cb039ea7ae803.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/27.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-d43ffc3f70e13e42.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/28.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-c1a71167b74250b4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/29.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-4e52dc5e3bab3f7e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/30.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-f5f703876fd31f45.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/31.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/client-f015faac12150848.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/32.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/33.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/34.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/35.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/36.jpg</FullUrl>
-        <IsDefault>false</IsDefault>
-      </PhotoSchema>
-      <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/37.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094358679/general-0440472b636260cc.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
     </Photos>
@@ -935,11 +821,11 @@
       <Type>septicTank</Type>
     </Drainage>
     <Water>
-      <SuburbanWaterType>borehole</SuburbanWaterType>
+      <SuburbanWaterType>well</SuburbanWaterType>
     </Water>
     <House>
       <MaterialTypes>
-        <MaterialType>brick</MaterialType>
+        <MaterialType>aerocreteBlock</MaterialType>
       </MaterialTypes>
       <Condition>interiorDecorationRequired</Condition>
     </House>
@@ -965,10 +851,6 @@
 Возможна рассрочка на покупку.
 Вид разрешенного использования - комплексная жилая застройка .</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
-    <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
-    </Coordinates>
     <Phones>
       <PhoneSchema>
         <CountryCode>+7</CountryCode>
@@ -1079,24 +961,21 @@
   <object>
     <Category>houseSale</Category>
     <ExternalId>kps-8094271259</ExternalId>
-    <Description>Шикарный «Дом Архитектора»из клеенного бруса ждет своих хозяев в поселке «Счастье»!
-В доме 2 мастер-спальни, детская, кабинет, кухня, гостиная, столовая , теплая терраса, сауна, постирочная, навес под два парковочных места.
+    <Description>«Дом Архитектора» из клеёного бруса ждёт своих хозяев в посёлке «Счастье»!
+В доме две мастер-спальни, детская, кабинет, кухня, гостиная, столовая, тёплая терраса, сауна, постирочная, навес на два автомобиля.
 Представьте себе утро, когда вы просыпаетесь не от шума машин за окном, а от пения птиц и аромата свежесваренного кофе...
-Представили? А теперь представьте этот самый идеальный день в своем собственном доме площадью 354 квадратных метра с участком 10 соток!
-Вот что вас ждет здесь:
-Закрытый и уютный посёлок «Счастье», где каждый найдет свое личное пространство;
-Возможность построить именно тот дом, о котором всегда мечтали (строительство ведётся юридическим лицом, так что никаких рисков);
-Удобная инфраструктура: всего 10 километров от города Твери, рядом остановка общественного транспорта и будущая развязка трассы М11;
-В течение двух лет будет построена высокоскоростная магистраль протяженностью 4,6 км (Автодорога академика Туполева), это делает локацию привлекательной, так как не будет пробок , и время в пути до дома максимально сократится.
-ЗАГОРОДНЫЙ КОМПЛЕКС ENCORE RESORT
-строится в 7 минутах от поселка! Это повышает инвестиционную привлекательность домов и стоимости земельных участков.
-Природа вокруг: река Орша всего в 700 метрах, лес совсем близко – идеальные условия для отдыха и прогулок на свежем воздухе;
-Для тех, кто любит комфорт и удобство: ремонт можно заказать по своему вкусу и добавить новые решения
-Не упустите шанс поселиться там, где ваша жизнь станет еще счастливее!</Description>
+Представили? А теперь представьте этот день в своём доме площадью 354 квадратных метра на участке 10 соток!
+«Счастье» — закрытый и уютный посёлок, где у каждого есть своё личное пространство.
+Строительство ведёт юридическое лицо.
+До Твери 10 км. Рядом остановка общественного транспорта и будущая развязка трассы М11.
+В районе посёлка запланировано строительство скоростной дороги протяжённостью 4,6 км.
+В семи минутах от посёлка строится загородный комплекс Encore Resort.
+Река Орша всего в 700 метрах. Совсем рядом лес и места для прогулок на свежем воздухе.
+Ремонт можно заказать по своему вкусу.</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
     <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
+      <Lat>56.817820</Lat>
+      <Lng>36.170254</Lng>
     </Coordinates>
     <Phones>
       <PhoneSchema>
@@ -1115,163 +994,167 @@
     <HasBathhouse>true</HasBathhouse>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/01.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-3dfee42810c6f21b.jpg</FullUrl>
         <IsDefault>true</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/02.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-d33631cbce47d97e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/03.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-3d594264d539b80e.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/04.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-3440ed9efb38b67d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/05.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-bc8261c8b682410a.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/06.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-00b2aef83a0cdcdb.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/07.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-c6b187c14f23db44.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/08.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-76be11c52fab16fb.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/09.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-0e2fd306c570eb1d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/10.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-b424a63536baba89.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/11.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-54e800dac51209c7.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/12.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-9cdf5dc043743c84.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/13.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-282ebb876815b4ac.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/14.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-defc6d6a6b50c0f2.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/15.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-f0119c27821ee773.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/16.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-a158551cf8856ca7.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/17.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-b1bbe9a1c9c4c3e5.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/18.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-ef6711b7af3089f3.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/19.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-480722005b14b29c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/20.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-f699d1bfbde55fe4.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/21.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-089c29d343af61f3.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/22.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-34fdcd24d355b6ed.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/23.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-44b8d9731e007901.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/24.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-412c7688aee6091c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/25.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-feea6907bf54bc6c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/26.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-e621524a2bd77e1b.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/27.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-38edaa0a04668d76.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/28.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-8890befc9b797cfe.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/29.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-0b719f65604b3506.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/30.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-754b73615295d3a1.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/31.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-6f10765368992e6c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/32.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-4acf2c487948a532.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/33.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-3195075e088fa891.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/34.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-cc32b0e993c7c65d.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/35.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-4786ab9eee2e1b74.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/36.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-c903776f68a77a06.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/37.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-caabd6102c160253.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/38.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-2da895a7fb4b5c2c.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/39.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-c7de395d81feb433.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
       <PhotoSchema>
-        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/40.jpg</FullUrl>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/clean-7cd1fe9eba2bf481.jpg</FullUrl>
+        <IsDefault>false</IsDefault>
+      </PhotoSchema>
+      <PhotoSchema>
+        <FullUrl>https://dpoleschukbm-creator.github.io/kp-schastye-feed/photos/8094271259/general-0440472b636260cc.jpg</FullUrl>
         <IsDefault>false</IsDefault>
       </PhotoSchema>
     </Photos>
@@ -1323,10 +1206,6 @@
 Мы готовы помочь с любой разрешительной документацией , получением лицензий, постановки зданий на учет в Росреестре.
 Вид разрешенного использования - комплексная жилая застройка, ИЖС</Description>
     <Address>Тверская область, Калининский муниципальный округ, деревня Крупшево</Address>
-    <Coordinates>
-      <Lat>re.compile('[a-zA-Z]')</Lat>
-      <Lng>36.170467</Lng>
-    </Coordinates>
     <Phones>
       <PhoneSchema>
         <CountryCode>+7</CountryCode>

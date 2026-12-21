@@ -6,7 +6,7 @@
     python build.py --photos     # + скачать фото в docs/photos/
 
 docs/photos.html — страница со всеми фото фида и их номерами (порядок как в фиде,
-№1 — главное). Нужна, чтобы владелец мог сказать «дом 100 м², фото 7».
+№1 — главное). Нужна, чтобы владелец мог сказать «дом 106,5 м², фото 7».
 """
 import hashlib
 import html
@@ -25,7 +25,7 @@ BASE_URL = "https://dpoleschukbm-creator.github.io/kp-schastye-feed"
 PHONE = "9038018808"
 ADDRESS = "Тверская область, Калининский муниципальный округ, деревня Крупшево"
 SETTLEMENT = "Счастье"
-LAT, LNG = "56.819479", "36.170467"
+LATITUDE, LNG = "56.817820", "36.170254"
 MAX_PHOTOS = 50
 
 # --- чистка описаний -------------------------------------------------------
@@ -38,6 +38,8 @@ EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
 
 
 def fix_word(w: str) -> str:
+    if w in ("Box", "box", "BOX"):
+        return w
     if not CYR.search(w) and all(c in LAT2CYR for c in w):
         # слово целиком из латинских двойников («B», «c», «M11») — это кириллица
         return "".join(LAT2CYR[c] for c in w)
@@ -82,10 +84,13 @@ def download_photos(avito_id: str, urls: list[str], removed: list[str]) -> None:
                 time.sleep(2)
 
 
-def photo_urls(avito_id: str, removed: list[str]) -> list[str]:
+def photo_urls(avito_id: str, removed: list[str], order=None) -> list[str]:
     folder = DOCS / "photos" / avito_id
     seen, urls = set(), []
-    for p in sorted(folder.glob("*.jpg")):
+    paths = [folder / n for n in order] if order else sorted(folder.glob("*.jpg"))
+    for p in paths:
+        if p.parent != folder or not p.is_file():
+            raise ValueError(f"{avito_id}: missing file {p.name}")
         if p.name in removed:
             continue
         digest = hashlib.md5(p.read_bytes()).hexdigest()
@@ -107,9 +112,10 @@ def build_object(o: dict, desc: str, photos: list[str]) -> str:
          tag("Category", "houseSale" if is_house else "landSale"),
          tag("ExternalId", f"kps-{o['avitoId']}"),
          tag("Description", desc),
-         tag("Address", ADDRESS),
-         "    <Coordinates>", tag("Lat", LAT, 6), tag("Lng", LNG, 6), "    </Coordinates>",
-         "    <Phones>", "      <PhoneSchema>",
+         tag("Address", ADDRESS)]
+    if is_house:
+        x += ["    <Coordinates>", tag("Lat", LATITUDE, 6), tag("Lng", LNG, 6), "    </Coordinates>"]
+    x += ["    <Phones>", "      <PhoneSchema>",
          tag("CountryCode", "+7", 8), tag("Number", PHONE, 8),
          "      </PhoneSchema>", "    </Phones>",
          tag("SettlementName", SETTLEMENT)]
@@ -269,7 +275,7 @@ def build_photos_page(items: list[tuple[dict, list[str]]]) -> str:
         "<h1>Фото в фиде КП «Счастье»</h1>",
         '<p class="lead">Номер на фото — его место в объявлении на Домклике и ЦИАН. '
         "<b>Фото №1 — главное</b>, его видно в поиске. Нажмите на фото, чтобы открыть его целиком.</p>",
-        '<p class="lead">Чтобы заменить фото, напишите, например: «Дом 100 м², фото 7». '
+        '<p class="lead">Чтобы заменить фото, напишите, например: «Дом 106,5 м², фото 7». '
         'Сам фид: <a href="feed.xml">feed.xml</a>.</p>',
         "</header>",
         '<nav class="chips" aria-label="Объекты"><div class="chips-row">'
@@ -298,6 +304,8 @@ def main() -> None:
 
     if "--photos" in sys.argv:
         for o in objects:
+            if "photoOrder" in o:
+                continue
             download_photos(o["avitoId"], media[o["avitoId"]]["imgs"], o.get("removedPhotos", []))
             print(f"фото {o['avitoId']}: ok")
 
@@ -312,7 +320,7 @@ def main() -> None:
         desc = clean_description(desc)  # «стало» из descReplace чистится так же, как исходный текст
         if not 15 <= len(desc) <= 7000:
             raise RuntimeError(f"{o['avitoId']}: длина описания {len(desc)} вне 15–7000")
-        photos = photo_urls(o["avitoId"], o.get("removedPhotos", []))
+        photos = photo_urls(o["avitoId"], o.get("removedPhotos", []), o.get("photoOrder"))
         if not photos:
             raise RuntimeError(f"{o['avitoId']}: нет фото, запустите с --photos")
         parts.append(build_object(o, desc, photos))
